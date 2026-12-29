@@ -3,7 +3,10 @@
 In 14 days, we’ll build and launch a real four-page website for our French school. We’ll learn the six steps of the Software Development Life Cycle (SDLC) so we can use them on our next project.
 
 ## Project board
-https://trello.com/b/z2nzkyLH
+[Trello Board](https://trello.com/b/z2nzkyLH)
+
+## Demo site
+[Github demo site](https://bmthansinc.github.io/project_et/index.html)
 
 ## Who’s in charge?
 
