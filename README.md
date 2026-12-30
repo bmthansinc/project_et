@@ -5,6 +5,9 @@ In 14 days, we’ll build and launch a real four-page website for our French sch
 ## Project board
 [Trello Board](https://trello.com/b/z2nzkyLH)
 
+## Mockup
+[Figma Mockup](https://www.figma.com/design/Mb6bbT03afTlEiAHFEuCIr/Project_ET?node-id=0-1&p=f&t=82HBW7SeP88qoZhz-0)
+
 ## Demo site
 [Github demo site](https://bmthansinc.github.io/project_et/index.html)
 

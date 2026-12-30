@@ -1,8 +1,8 @@
 body {
   min-height: 100vh;
   margin: 0;
-  color: #24324a;
-  background: #fffaf4;
+  color: #172a62;
+  background: #fff;
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
@@ -17,15 +17,15 @@ a {
 
 .site-header {
   align-items: center;
+  border-bottom: 2px solid #1688ff;
   display: flex;
   justify-content: space-between;
-  margin: 0 auto;
-  max-width: 1120px;
-  padding: 1.5rem 1.5rem;
+  margin: 0;
+  padding: 1.5rem max(1.5rem, calc((100vw - 1120px) / 2 + 1.5rem));
 }
 
 .logo {
-  color: #e85d5d;
+  color: #1034c4;
   font-size: 1.65rem;
   font-weight: 800;
   text-decoration: none;
@@ -37,7 +37,7 @@ nav {
 }
 
 nav a {
-  color: #24324a;
+  color: #172a62;
   font-size: 0.95rem;
   font-weight: 700;
   text-decoration: none;
@@ -45,25 +45,30 @@ nav a {
 
 nav a:hover,
 .feature-card a:hover {
-  color: #e85d5d;
+  color: #1034c4;
 }
 
 main {
   margin: 0 auto;
   max-width: 1120px;
-  padding: 2rem 1.5rem 5rem;
+  padding: 0 1.5rem 5rem;
 }
 
 .hero {
   align-items: center;
+  background: #f6f8ff;
+  border-bottom: 2px solid #1688ff;
   display: grid;
   gap: 4rem;
   grid-template-columns: 1.2fr 0.8fr;
   min-height: 470px;
+  margin-left: calc(50% - 50vw);
+  padding: 3.5rem max(1.5rem, calc((100vw - 1120px) / 2 + 1.5rem));
+  width: 100vw;
 }
 
 .eyebrow {
-  color: #e85d5d;
+  color: #1034c4;
   font-size: 0.8rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -79,7 +84,7 @@ h3 {
 }
 
 h1 {
-  color: #24324a;
+  color: #172a62;
   font-size: clamp(2.8rem, 6vw, 5.1rem);
   letter-spacing: -0.04em;
   margin-bottom: 1.5rem;
@@ -87,7 +92,7 @@ h1 {
 }
 
 .intro {
-  color: #5e6878;
+  color: #536486;
   font-size: 1.15rem;
   margin-bottom: 2rem;
   max-width: 560px;
@@ -100,7 +105,7 @@ h1 {
 }
 
 .button {
-  border-radius: 999px;
+  border-radius: 3px;
   display: inline-block;
   font-weight: 700;
   padding: 0.8rem 1.25rem;
@@ -108,24 +113,23 @@ h1 {
 }
 
 .button-primary {
-  background: #e85d5d;
+  background: #1034c4;
   color: #fff;
 }
 
 .button-primary:hover {
-  background: #cf4d4d;
+  background: #08299f;
 }
 
 .button-secondary {
-  border: 1px solid #e7c9bd;
-  color: #e85d5d;
+  border: 1px solid #1034c4;
+  color: #1034c4;
 }
 
 .hero-card {
   align-items: center;
-  background: #f8d8c8;
-  border-radius: 45% 45% 42% 42%;
-  color: #24324a;
+  background: #1034c4;
+  color: #fff;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -136,19 +140,20 @@ h1 {
   width: min(100%, 330px);
 }
 
-.hero-card-emoji {
-  font-size: 4.5rem;
-  margin-bottom: 0.5rem;
+.hero-card-logo {
+  display: block;
+  margin-bottom: 1rem;
+  width: min(100%, 175px);
 }
 
 .hero-card p,
 .hero-card span:last-child {
-  color: #5e6878;
+  color: #dce5ff;
   margin: 0;
 }
 
 .hero-card strong {
-  color: #e85d5d;
+  color: #fff;
   font-size: 2.5rem;
   line-height: 1.2;
 }
@@ -173,9 +178,10 @@ h2 {
 }
 
 .feature-card {
-  background: #fff;
-  border: 1px solid #f1e7df;
-  border-radius: 18px;
+  background: #f6f8ff;
+  border: 1px solid #d5e0ff;
+  border-radius: 5px;
+  border-top-width: 2px;
   padding: 1.7rem;
 }
 
@@ -191,19 +197,19 @@ h2 {
 }
 
 .feature-card p {
-  color: #5e6878;
+  color: #536486;
   margin-bottom: 1.25rem;
 }
 
 .feature-card a {
-  color: #e85d5d;
+  color: #1034c4;
   font-weight: 700;
   text-decoration: none;
 }
 
 .site-footer {
-  border-top: 1px solid #f1e7df;
-  color: #6b7280;
+  border-top: 1px solid #d5e0ff;
+  color: #536486;
   display: flex;
   font-size: 0.9rem;
   justify-content: space-between;
