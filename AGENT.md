@@ -39,3 +39,8 @@ Once the boys say **"Go!"** and you finish editing the code:
 1. **What Changed:** Briefly summarize the 1–2 things you just added or updated in plain language.
 2. **How to Test It:** Give them a quick 2-step check to test the change themselves (e.g., *"1. Refresh your browser tab. 2. Click the 'Fun French' button at the top to make sure it opens the right page."*).
 3. **Save Reminder:** Remind them to save their progress in **GitHub Desktop** (`Commit` + `Push origin`) if everything looks good!
+
+## 5. Verification Rule
+- Do not run verification tools, browser checks, link checks, or test commands.
+- Let the Project Bosses validate the website themselves.
+- In the response, tell the boys two simple things they can check themselves.
